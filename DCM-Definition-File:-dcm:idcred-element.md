@@ -7,8 +7,8 @@ The `<dcm:idcred>` element defines a single Crypto Identity Credential object:
       <dcm:certificate .../>
     </dcm:idcred>
 
-See [DCM Definitions: dcm:key](https://placeholder) and
-[DCM Definitions: dcm:certificate](https://placeholder) 
+See [DCM Definitions: dcm:key](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:key-element) and
+[DCM Definitions: dcm:certificate](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:certificate-element) 
 for the details of the`<dcm:key>` and `<dcm:certificate>` elements.
     
 Child Elements:
