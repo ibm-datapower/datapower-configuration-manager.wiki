@@ -406,7 +406,7 @@ Required properties:
 Upload files and directories based on an Ant <include> element.  
   
 (Note that this target employs a limited form of the `<dpupload>` Ant task definition,
-where each <dcm:upload> element results in a `<dpupload>` containing an `<include>` 
+where each `<dcm:upload>` element results in a `<dpupload>` containing an `<include>` 
 element (see Ant FileSet).  It is possible to write your own target that directly 
 invokes `<dpupload>` and incorporating the full power of the Ant FileSet.)  
   
