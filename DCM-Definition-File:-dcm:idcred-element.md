@@ -1,0 +1,23 @@
+# DCM Definition File: dcm:idcred element
+
+The `<dcm:idcred>` element defines a single Crypto Identity Credential object:
+    
+    <dcm:idcred name="...">
+      <dcm:key .../>
+      <dcm:certificate .../>
+    </dcm:idcred>
+
+See [DCM Definitions: dcm:key](https://placeholder) and
+[DCM Definitions: dcm:certificate](https://placeholder) 
+for the details of the`<dcm:key>` and `<dcm:certificate>` elements.
+    
+Child Elements:
+  
+    <dcm:key> - exactly one
+    <dcm:credential> - exactly one
+  
+
+Required Attributes:
+
+    name - name of the idcred object
+
