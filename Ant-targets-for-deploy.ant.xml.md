@@ -68,8 +68,8 @@ Create one or more certificate objects, optionally uploading the certificate fil
   
 The definition file must contain /dcm:definition/dcm:certificate elements.
   
-See [DCM Definitions File Format](https://placeholder) for the format of the definition
-file and [DCM Definitions: dcm:certificate](https://placeholder) for the details of the
+See [DCM Definitions File Format](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definitions-File-Format) for the format of the definition
+file and [DCM Definitions: dcm:certificate](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:certificate-element) for the details of the
 `<dcm:certificate>` element.
   
 Required properties:  
@@ -229,9 +229,9 @@ great deal of control over this process.
   
 The definition file must contain /dcm:definition/dcm:idcred elements.
   
-See [DCM Definitions File Format](https://placeholder) for the format of the definition
-file, [DCM Definitions: dcm:certificate](https://placeholder) for the details of the
-`<dcm:certificate>` element, and , [DCM Definitions: dcm:key](https://placeholder) for the details of the
+See [DCM Definitions File Format](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definitions-File-Format) for the format of the definition
+file, [DCM Definitions: dcm:certificate](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:certificate-element) for the details of the
+`<dcm:certificate>` element, and , [DCM Definitions: dcm:key](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:key-element) for the details of the
 `<dcm:key>` element.
   
 Required properties:  
@@ -280,8 +280,8 @@ DCM definition file.
   
 The definition file must contain /dcm:definition/dcm:deployment-policy elements.
   
-See [DCM Definitions File Format](https://placeholder) for the format of the definition
-file and [DCM Definitions: dcm:deployment-policy](https://placeholder) for the details of the
+See [DCM Definitions File Format](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definitions-File-Format) for the format of the definition
+file and [DCM Definitions: dcm:deployment-policy](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:deployment-policy-element) for the details of the
 `<dcm:deployment-policy>` element.
   
 Required properties:  
@@ -310,8 +310,8 @@ Create one or more key objects, optionally uploading the key files.
   
 The definition file must contain /dcm:definition/dcm:key elements.
   
-See [DCM Definitions File Format](https://placeholder) for the format of the definition
-file and [DCM Definitions: dcm:key](https://placeholder) for the details of the
+See [DCM Definitions File Format](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definitions-File-Format) for the format of the definition
+file and [DCM Definitions: dcm:key](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:key-element) for the details of the
 `<dcm:key>` element.
   
 Required properties:  
@@ -329,8 +329,8 @@ group object.  See objects-from-def to add that reference.
   
 The definition file must contain /dcm:definition/dcm:loadbalancergroup elements.
   
-See [DCM Definitions File Format](https://placeholder) for the format of the definition
-file and [DCM Definitions: dcm:loadbalancergroup](https://placeholder) for the details of the
+See [DCM Definitions File Format](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definitions-File-Format) for the format of the definition
+file and [DCM Definitions: dcm:loadbalancergroup](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:loadbalancergroup-element) for the details of the
 `<dcm:loadbalancergroup>` element.
   
 Required properties:  
@@ -345,9 +345,9 @@ as a result requires some skill and familiarity with the underlying SOMA XML.
   
 The definition file must contain /dcm:definition/dcm:object-\* elements.
   
-See [DCM Definitions File Format](https://placeholder) for the format of the definition
-file and [DCM Definitions: dcm:object-*](https://placeholder) for the details of the
-`<dcm:object-\*>` elements.
+See [DCM Definitions File Format](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definitions-File-Format) for the format of the definition
+file and [DCM Definitions: dcm:object-*](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:object-*-elements) for the details of the
+`<dcm:object-*>` elements.
   
 Required properties:  
   
@@ -412,8 +412,8 @@ invokes `<dpupload>` and incorporating the full power of the Ant FileSet.)
   
 The definition file must contain /dcm:definition/dcm:upload elements.
   
-See [DCM Definitions File Format](https://placeholder) for the format of the definition
-file and [DCM Definitions: dcm:upload](https://placeholder) for the details of the
+See [DCM Definitions File Format](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definitions-File-Format) for the format of the definition
+file and [DCM Definitions: dcm:upload](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:upload-element) for the details of the
 `<dcm:upload>` element.
   
 Required properties:  
@@ -429,8 +429,8 @@ great deal of control over this process.
   
 The definition file must contain /dcm:definition/dcm:valcred elements.
   
-See [DCM Definitions File Format](https://placeholder) for the format of the definition
-file and [DCM Definitions: dcm:valcred](https://placeholder) for the details of the
+See [DCM Definitions File Format](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definitions-File-Format) for the format of the definition
+file and [DCM Definitions: dcm:valcred](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:valcred-element) for the details of the
 `<dcm:valcred>` element.
   
 Required properties:  
