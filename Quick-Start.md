@@ -1,6 +1,6 @@
 ## DCM Quick Start  
 
-### Install CMAN
+### Install DCM
 
 Prerequisites:  
   
@@ -38,7 +38,7 @@ where
     pppp is the password for that userid  
 
 Here is a sample command line:  
-`ant -f deploy.ant.xml -Dcman.dir=. -Dhost=10.0.0.1 -Ddomain=default -Duid=admin check-access
+`ant -f deploy.ant.xml -Ddcm.dir=. -Dhost=10.0.0.1 -Ddomain=default -Duid=admin check-access
 `  
   
 Here is a sample output from the command:  
