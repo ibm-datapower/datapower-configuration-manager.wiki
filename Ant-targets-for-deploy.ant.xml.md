@@ -207,20 +207,6 @@ Optional properties:
     host-alias.comment - comment for the host alias
     host-alias.mAdminState - enabled/disabled (default enabled)
   
-### host-alias-set
-  
-Ensure that the specified host alias is defined on the appliance.
-  
-Required properties:  
-  
-    host-alias.name - name of host alias
-    host-alias.ip - IP address to associate with this host alias
-  
-Optional properties:  
-  
-    host-alias.comment - comment for the host alias
-    host-alias.mAdminState - enabled/disabled (default enabled)
-  
 ### idcred-from-def
   
 Create one or more idcred objects along with the underlying key/cert objects,
