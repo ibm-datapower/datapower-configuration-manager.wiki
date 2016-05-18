@@ -14,7 +14,7 @@ for the details of the`<dcm:key>` and `<dcm:certificate>` elements.
 Child Elements:
   
     <dcm:key> - exactly one
-    <dcm:credential> - exactly one
+    <dcm:certficate> - exactly one
   
 
 Required Attributes:
