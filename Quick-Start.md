@@ -24,9 +24,9 @@ should print something like this:
 4. Ensure that the ant command is on the path.  
   
 5. Build the jar file and the plugin:  
-`ant clean plugin`  
+`ant clean plugin -Dversion=1`  
   
-Note that the dist directory contains `dcm.1.jar` and `dcm.1.plugin.jar`.
+Note that the `dist` directory contains `dcm.1.jar` and `datapower-1.jar`.  These are the DCM jar file and the UrbanCode Deploy plugin, respectively.
   
 Run this command (from the dcm directory) to ensure that DCM is ready to go:  
     `ant -f deploy.ant.xml -Ddcm.dir=. -Dhost=hhhh -Ddomain=dddd -Duid=uuuu -Dpwd=pppp check-access
@@ -50,4 +50,4 @@ Here is a sample output from the command:
     BUILD SUCCESSFUL  
     Total time: 9 seconds  
   
-If you plan to use the DCM plugin in UrbanCode Deploy then install dcm.1.plugin.jar in UCD (Settings -> Automantion Plugins)  
+If you plan to use the DCM plugin in UrbanCode Deploy then install `datapower-1.jar` in UCD (Settings -> Automantion Plugins)  
