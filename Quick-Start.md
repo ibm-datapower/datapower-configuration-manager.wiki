@@ -50,4 +50,4 @@ Here is a sample output from the command:
     BUILD SUCCESSFUL  
     Total time: 9 seconds  
   
-If you plan to use the DCM plugin in UrbanCode Deploy then install `datapower-1.jar` in UCD (Settings -> Automantion Plugins)  
+If you plan to use the DCM plugin in UrbanCode Deploy then install `datapower-1.zip` in UCD (Settings -> Automantion Plugins)  
