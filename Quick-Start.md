@@ -26,7 +26,7 @@ should print something like this:
 5. Build the jar file and the plugin:  
 `ant clean plugin -Dversion=1`  
   
-Note that the `dist` directory contains `dcm.1.jar` and `datapower-1.jar`.  These are the DCM jar file and the UrbanCode Deploy plugin, respectively.
+Note that the `dist` directory contains `dcm.1.jar` and `datapower-1.zip`.  These are the DCM jar file and the UrbanCode Deploy plugin, respectively.
   
 Run this command (from the dcm directory) to ensure that DCM is ready to go:  
     `ant -f deploy.ant.xml -Ddcm.dir=. -Dhost=hhhh -Ddomain=dddd -Duid=uuuu -Dpwd=pppp check-access
