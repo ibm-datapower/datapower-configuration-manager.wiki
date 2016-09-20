@@ -72,20 +72,20 @@ Required Attributes:
     
     or
     
-    <dcm:object-create class="..." existingname="..." newname="...">
+    <dcm:object-create class="..." existing-name="..." new-name="...">
       [ configuration-modifying elements ]
     </dcm:object-create>
     
     or
     
-    <dcm:object-create class="..." existingname="..." newname="..." export="...">
+    <dcm:object-create class="..." existing-name="..." new-name="..." export="...">
       [ configuration-modifying elements ]
     </dcm:object-create>
     
 Required Attributes:
   
     class - name of class (e.g. Matching or WSProxy)
-    existingname - name of existing object
+    existing-name - name of existing object
     newname - name for object being created
     export - path to .zip export file
   
