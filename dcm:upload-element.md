@@ -13,11 +13,11 @@ Required Attributes:
   
 Upload all files and subdirectories to a directory on DP:
   
-    <dcm:upload local="${user.dir}/bob/**.*" remote="local:///something/bob">
+    <dcm:upload local="${user.dir}/bob/**.*" remotedir="local:///something/bob">
   
 Upload a specific file
   
-    <dcm:upload local="${user.dir}/bob/alice" remote="local:///something/bob">
+    <dcm:upload local="${user.dir}/bob/alice" remotedir="local:///something/bob">
   
 ## Alternative
   
