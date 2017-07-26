@@ -1,4 +1,4 @@
-#Plug-in Troubleshooting
+# Plug-in Troubleshooting
 
 Many of the same tactics outlined in the main [Troubleshooting Wiki](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/Troubleshooting) page can be applied to the plug-in. To replicate these strategies, you first need to identify the Ant command being run by the plug-in step. Within all DataPower step output logs, the DataPower Configuration Manager (DCM) command is displayed. This same command can be run manually in a terminal or via an [IBM UrbanCode Deploy Shell step](https://developer.ibm.com/urbancode/plugin/shell-ibmucd/). The command in question is always preceded by the `command:` marker.
 
