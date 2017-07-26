@@ -9,4 +9,4 @@ DCM is built in several layers and the top layer is based on Ant and a build fil
 See the Quick Start page for details on getting DCM up and running on the command line and under UrbanCode Deploy as a plugin.
 
 ## Operating System Support
-We highly recommend running commands, both manually and via an IBM UrbanCode Agent, on Linux operating systems. There is a severe bug in Windows-based Ant that incorrectly parses many special characters. This issue is further detailed in the [Invalid Characters on Windows](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/Invalid-Characters-on-Windows) Wiki page.
+We highly recommend running commands, both manually and via an IBM UrbanCode Agent, on Linux operating systems. There is a severe bug in Ant on Windows that incorrectly parses many special characters. This issue is further detailed in the [Invalid Characters on Windows](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/Invalid-Characters-on-Windows) Wiki page.
