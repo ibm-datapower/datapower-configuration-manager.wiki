@@ -31,3 +31,7 @@ Other failures, such as the failure to delete a domain because a user is current
 DCM, for all its capabilities, is a fairly shallow piece of code.  Each operation in deploy.ant.xml invokes one or more macrodefs in dcm-taskdefs.ant.xml which in turn invoke stylesheets and Java code to generate one or more SOMA requests, and to process DataPower's responses to those requests.  Adding `<echo>` elements to Ant scripting, `<xsl:message>` elements to stylesheets, and `System.out.println()` to .java files is pretty simple.  The build files and Java code are all pretty straightforward while the stylesheets can be a little more daunting.  Don't hesitate to ask for a little help if you end up working through the stylesheets at some point.
   
 DCM bugs do show up now and then and there has been one instance where DataPower was not correctly handling a SOMA request (that led to a PMR).
+
+## Ant Verbose (-v) and Debug (-d) Flags
+
+Ant offers two arguments to help debug the tool, the Version and Debug flags. These two flags, when set on the command, can provide some in depth error reporting about the runtime logic. This is recommended if you are interested in the DCM DCM xml code. As this testing can be done relatively easily through a terminal, it has not been added to the plug-in. 
