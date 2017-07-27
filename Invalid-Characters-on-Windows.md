@@ -15,5 +15,5 @@ Special characters in files do not experience this issue. This error only pertai
 
 DCM and plug-in users who do not expect to use special characters should be able to use a Windows Agent or terminal without problems. 
 
-## Update
+## Update (July 27, 2017)
 In DataPower plug-in v15, we began adding double quotes to the password field. This will escape all special characters (except double quotes). This should be sufficient for most special character errors. If you find a similar error in another property, whether in the plug-in or DCM tool, try surrounding it in double or single quotes! 
