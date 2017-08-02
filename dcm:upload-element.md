@@ -7,7 +7,7 @@ The `<dcm:upload>` element defines a set of files to upload:
 Required Attributes:
   
     local - string suitable for an Ant FileSet <include> element
-    remote - fully qualified path for a directory on the target appliance
+    remotedir - fully qualified path for a directory on the target appliance
   
 ## Examples
   
