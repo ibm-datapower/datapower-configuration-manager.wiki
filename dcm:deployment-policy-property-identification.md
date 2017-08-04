@@ -1,6 +1,6 @@
 ## Deployment Policy Property Identification
 
-To take full advantage of the Deployment Policy, you must have a firm understanding of how and where to identify each elements properties. The DataPower plugin's advanced walkthrough shows how to set up the definitions file, but does not explain directly where to find each value. This documentation will explain exactly that. 
+Configuration of the definitions file and deployment policy is a fairly complex process, but provides powerful capabilities to define deployments. To take advantage of the deployment policy configuration file, you must have a firm understanding of how and where to identify each elements properties. The DataPower plugin's advanced walkthrough shows how to set up the definitions file, but does not explain directly where to find each value. This documentation will explain exactly that. 
 
 Understanding the deployment policy's values and syntax means that you must have a decent understanding of the `export.xml` file. In every `export.zip`, there is an associated `export.xml` file. This file contains all of the configuration of the importing objects: names, properties, object types, etc. The `name`, `type`, `device`, and `domain` values can all be found in this file. Open up the `export.xml` file in a text editor and quickly identify strings using the `ctrl-f` search functionality.
 
