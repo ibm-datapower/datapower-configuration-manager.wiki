@@ -1,6 +1,6 @@
 # DataPower Rollback
 
-Through IBM UrbanCode Deploy, one can easily rollback to a working state if problems arise. However, it requires the UCD manager to be proactive in what component versions are the "working" versions. The [Rollback Scenarios in IBM UrbanCode Deploy(https://www.youtube.com/watch?v=8hH25vJ2f3E) video provides a high level overview of how one might implement a rollback strategy in IBM UrbanCode Deploy. This video is not DataPower specific and can be applied to nearly all integrations.
+Through IBM UrbanCode Deploy, one can easily rollback to a working state if problems arise. However, it requires the UCD manager to be proactive in what component versions are the "working" versions. The [Rollback Scenarios in IBM UrbanCode Deploy](https://www.youtube.com/watch?v=8hH25vJ2f3E) video provides a high level overview of how one might implement a rollback strategy in IBM UrbanCode Deploy. This video is not DataPower specific and can be applied to nearly all integrations.
 
 DataPower offers two different methods to perform a rollback: Backups and Checkpoints. When the DataPower reaches the correct working step, IBM UrbanCode Deploy needs to properly document this state. This is done by creating a [Snapshot](https://www.ibm.com/support/knowledgecenter/en/SS4GSP_6.2.4/com.ibm.udeploy.doc/topics/app_snapshot.html) that contains all versions necessary to recreate this state.
 
