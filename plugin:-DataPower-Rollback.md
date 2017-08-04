@@ -12,7 +12,7 @@ In most instances, a full backup is enough to bring DataPower, or other integrat
 ## Additional Configuration Changes
 Sometimes, version artifacts take the form of a configuration changes. If this is the case, then you will need to start at a base state. Whether this is a blank DataPower server or based on a specific backup, IBM UrbanCode Deploy will need to begin with that baseline state. This can be achieved through the Full Backup process described above. Once set, UCD can then incrementally apply the various configuration changes to create the defined working state. This approach, because it requires significantly more working components, should use the snapshot approach to manage versions.
 
-## Timer Backups
+## Timed Backups
 Through IBM UrbanCode Deploy's [scheduled deployments](https://www.ibm.com/support/knowledgecenter/en/SS4GSP_6.2.5/com.ibm.udeploy.doc/topics/schedules_ch.html), one can configure daily/weekly/hourly backups. Through this approach, the UCD manager can configure a backup to be taken at a set increment.
 
 ## Defined Backups
