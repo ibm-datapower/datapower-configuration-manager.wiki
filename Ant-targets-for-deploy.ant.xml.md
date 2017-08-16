@@ -69,7 +69,7 @@ Create one or more certificate objects, optionally uploading the certificate fil
 The definition file must contain /dcm:definition/dcm:certificate elements.
   
 See [DCM Definitions File Format](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definitions-File-Format) for the format of the definition
-file and [DCM Definitions: dcm:certificate](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/DCM-Definition-File:-dcm:certificate-element) for the details of the
+file and [DCM Definitions: dcm:certificate](https://github.com/ibm-datapower/datapower-configuration-manager/wiki/dcm:certificate-element) for the details of the
 `<dcm:certificate>` element.
   
 Required properties:  
